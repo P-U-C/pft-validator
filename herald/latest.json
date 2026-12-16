@@ -4,20 +4,20 @@
   "edition_id": "herald-2026-12-16",
   "edition_date": "2026-12-16",
   "edition_number": 247,
-  "generated_at": "2026-12-16T07:31:38Z",
+  "generated_at": "2026-12-16T08:34:51Z",
   "title": "The Hive Herald",
   "tagline": "Dispatches from the Post Fiat colony \u2014 on-chain intelligence, daily",
   "lead": {
-    "headline": "Memo velocity dropped to 0 vs a 69 seven-day average.",
-    "why_it_matters": "Lower throughput in the task economy tends to precede either a maintenance window or a rebound. Watch the next 24h for direction.",
+    "headline": "Memo velocity climbed to 171 (vs 131 avg).",
+    "why_it_matters": "Rising memo throughput signals task activity picking up. Contributors may find more reward opportunities in the next window.",
     "derived_from": [
       "sections.PULSE",
       "sections.WATCH"
     ]
   },
   "data_window": {
-    "start": "2026-12-15T07:31:38Z",
-    "end": "2026-12-16T07:31:38Z",
+    "start": "2026-12-15T08:34:51Z",
+    "end": "2026-12-16T08:34:51Z",
     "duration": "24h",
     "timezone": "UTC"
   },
@@ -54,27 +54,27 @@
       "tier": "free",
       "name": "Pulse",
       "tagline": "Network vital signs",
-      "as_of": "2026-12-16T07:31:38Z",
+      "as_of": "2026-12-16T08:34:51Z",
       "lookback_window": "24h",
       "methodology_version": "1.1.0",
       "freshness_status": "fresh",
       "methodology_note": "Health score copied from the hourly health.json surface. Wallet counts and memo velocity derived from the chain-index snapshot taken at as_of.",
       "metrics": {
-        "health_score": 0.646,
+        "health_score": 0.6672,
         "health_grade": "B",
-        "total_wallets": 1082,
-        "contributors": 341,
+        "total_wallets": 1090,
+        "contributors": 349,
         "bots": 733,
         "infrastructure": 8,
-        "memos_today": 0,
-        "memos_yesterday": 0,
-        "memo_7d_daily_avg": 68.7,
-        "velocity_direction": "dropping",
-        "total_transactions": 390928,
-        "total_memos": 26807,
+        "memos_today": 171,
+        "memos_yesterday": 275,
+        "memo_7d_daily_avg": 130.7,
+        "velocity_direction": "rising",
+        "total_transactions": 392262,
+        "total_memos": 28132,
         "sybil_clusters": 6
       },
-      "narrative": "Health: 0.646 (B). 1082 wallets, 341 contributors. 0 memos yesterday vs 69 avg. Velocity dropping.",
+      "narrative": "Health: 0.6672 (B). 1090 wallets, 349 contributors. 171 memos today vs 131 avg. Velocity rising.",
       "access": {
         "tier": "free",
         "subscription_required": false,
@@ -85,7 +85,7 @@
       "tier": "premium",
       "name": "Flow of Capital",
       "tagline": "Where PFT moved in the last 24 hours",
-      "as_of": "2026-12-16T07:31:38Z",
+      "as_of": "2026-12-16T08:34:51Z",
       "lookback_window": "24h",
       "methodology_version": "1.1.0",
       "freshness_status": "fresh",
@@ -114,7 +114,7 @@
       "tier": "premium",
       "name": "Who Stirs the Hive",
       "tagline": "Rising contributors, new arrivals, gone-quiet alerts",
-      "as_of": "2026-12-16T07:31:38Z",
+      "as_of": "2026-12-16T08:34:51Z",
       "lookback_window": "168h",
       "methodology_version": "1.1.0",
       "freshness_status": "fresh",
@@ -123,8 +123,46 @@
       "new_wallet_window_days": 7,
       "most_active_window_days": 7,
       "metrics": {
-        "most_active_7d": [],
-        "new_wallets_7d": [],
+        "most_active_7d": [
+          {
+            "address": "rhyB6duvji3PHFtUeqBvZ6PXUAQBgdoUFk",
+            "memos": 1083
+          },
+          {
+            "address": "rnhbqEUZJGmtPsTqDq9u9TijBRQ7mLog5M",
+            "memos": 1
+          },
+          {
+            "address": "rHbEppzTcVHm79sD6ZecG7GkftAvfHk3Kr",
+            "memos": 1
+          },
+          {
+            "address": "r4RPpeS2kUE8BjY9LvKbptW8PQVHhVWghS",
+            "memos": 1
+          }
+        ],
+        "new_wallets_7d": [
+          {
+            "address": "rPrV3LvaJSf6biS17EEJeZEF6VCQrKtAMz",
+            "discovered": "2026-12-16T08:00:01.629Z"
+          },
+          {
+            "address": "rhiwxaE8XDPtH9p48SzEh7ueqfrKNnkC7B",
+            "discovered": "2026-12-16T08:00:01.629Z"
+          },
+          {
+            "address": "ra3pXN9BG3ssBNz7bJFbq3Dj9C8RhpK3iF",
+            "discovered": "2026-12-16T08:00:01.629Z"
+          },
+          {
+            "address": "rKBCQstGyrr7FVJxAazA4HVRKTxnH6tixG",
+            "discovered": "2026-12-16T08:00:01.629Z"
+          },
+          {
+            "address": "rhboQHRtY5UVV5ctZ6hgrFZdSk9Dh5r7jN",
+            "discovered": "2026-12-16T08:00:01.629Z"
+          }
+        ],
         "gone_quiet": [
           {
             "address": "raL2kvboRVC7Q1pm7C9VvhJuXK4M1FGwzd",
@@ -137,11 +175,6 @@
             "lifetime_memos": 691
           },
           {
-            "address": "r4RPpeS2kUE8BjY9LvKbptW8PQVHhVWghS",
-            "last_active": "2026-10-13T17:27:42.000Z",
-            "lifetime_memos": 660
-          },
-          {
             "address": "rDVKRNp3kWE1ykryU8ta6bBZWrFjFetyjB",
             "last_active": "2026-04-27T16:15:51.000Z",
             "lifetime_memos": 594
@@ -150,12 +183,17 @@
             "address": "rsZ8Si5t3TzEdnBfcRny6ydfnQvgjxspqq",
             "last_active": "2026-05-05T19:55:23.000Z",
             "lifetime_memos": 587
+          },
+          {
+            "address": "rnmLkDT2SBeaFA5z2ogdUCbJ2GMzn2sLLu",
+            "last_active": "2026-06-10T13:49:31.000Z",
+            "lifetime_memos": 495
           }
         ]
       },
-      "narrative": "No activity data. 133 contributor(s) went quiet (7+ days silent).",
+      "narrative": "Most active (7d): rhyB6d...oUFk (1083 memos). 22 new wallet(s) this week. 132 contributor(s) went quiet (7+ days silent).",
       "preview": {
-        "headline": "0 new wallets, 5 went quiet this week",
+        "headline": "5 new wallets, 5 went quiet this week",
         "locked": true
       },
       "access": {
@@ -168,7 +206,7 @@
       "tier": "premium",
       "name": "Sybil Watch",
       "tagline": "Anomaly alerts and enforcement state",
-      "as_of": "2026-12-16T07:31:38Z",
+      "as_of": "2026-12-16T08:34:51Z",
       "lookback_window": "24h",
       "methodology_version": "1.1.0",
       "freshness_status": "fresh",
@@ -178,14 +216,14 @@
       "enforcement_state_reason": "No direct infrastructure\u2192bot transactions detected in the 24h window (Q2 from CASE-001)",
       "metrics": {
         "new_sybil_detections_24h": null,
-        "bot_ratio_pct": 67.7,
+        "bot_ratio_pct": 67.2,
         "review_queue": 1,
         "enforcement_state": "partial",
         "reward_leaks_ever": 0
       },
-      "narrative": "769 sybil accounts tracked across 6 cluster(s). Bot ratio: 67.7%. 1 wallet(s) in review queue. Enforcement: partial. Zero reward leaks.",
+      "narrative": "769 sybil accounts tracked across 6 cluster(s). Bot ratio: 67.2%. 1 wallet(s) in review queue. Enforcement: partial. Zero reward leaks.",
       "preview": {
-        "headline": "0 new sybil detections, bot ratio at 67.7%",
+        "headline": "0 new sybil detections, bot ratio at 67.2%",
         "locked": true
       },
       "access": {
@@ -198,7 +236,7 @@
       "tier": "premium",
       "name": "From the Archive Vault",
       "tagline": "Full-history exclusive insights only we can produce",
-      "as_of": "2026-12-16T07:31:38Z",
+      "as_of": "2026-12-16T08:34:51Z",
       "lookback_window": "24h",
       "methodology_version": "1.1.0",
       "freshness_status": "fresh",
@@ -264,15 +302,15 @@
     "positioning": "The canonical public edition contract for a subscription-native intelligence product: machine-readable, archiveable, tier-aware, downstream-stable, and auditable against live indexed network data."
   },
   "integrity": {
-    "payload_sha256": "sha256:03d12d554a49b51a7547544f45117ec06aeb746f0d4a3fdf87038f102473793e",
+    "payload_sha256": "sha256:3a513b912cc8908318774ed6cb1b7206ce720653251a2dec8529541f7c1a1eda",
     "generated_from": [
       "chain-index.db",
       "health.json",
       "auth.json"
     ],
     "source_snapshot_hashes": {
-      "health": "sha256:d8f917180cc4dc69f90eab7093fa2d3f88ebde42cac9bfa2024b16451031b496",
-      "auth": "sha256:d806509202ab2068be2a25e8d431f55741da08b6c64eeebd3ef02eef2d688e22"
+      "health": "sha256:b0442ef947a602047c50c8c33195ed120d3891151ca6fec3d489fe9c4107852f",
+      "auth": "sha256:a601318a839e207d6f5f648affb6041706b2e69566757a3588b799cb541ea96b"
     },
     "determinism_note": "Edition generated from indexed public data and published analytics surfaces without manual overrides. Same chain index + same hourly crawl produces the same payload.",
     "canonical_serialization": "json_sort_keys",
