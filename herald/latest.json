@@ -4,7 +4,7 @@
   "edition_id": "herald-2026-12-16",
   "edition_date": "2026-12-16",
   "edition_number": 247,
-  "generated_at": "2026-12-16T13:33:56Z",
+  "generated_at": "2026-12-16T14:34:16Z",
   "title": "The Hive Herald",
   "tagline": "Dispatches from the Post Fiat colony \u2014 on-chain intelligence, daily",
   "lead": {
@@ -16,8 +16,8 @@
     ]
   },
   "data_window": {
-    "start": "2026-12-15T13:33:56Z",
-    "end": "2026-12-16T13:33:56Z",
+    "start": "2026-12-15T14:34:16Z",
+    "end": "2026-12-16T14:34:16Z",
     "duration": "24h",
     "timezone": "UTC"
   },
@@ -54,13 +54,13 @@
       "tier": "free",
       "name": "Pulse",
       "tagline": "Network vital signs",
-      "as_of": "2026-12-16T13:33:56Z",
+      "as_of": "2026-12-16T14:34:16Z",
       "lookback_window": "24h",
       "methodology_version": "1.1.0",
       "freshness_status": "fresh",
       "methodology_note": "Health score copied from the hourly health.json surface. Wallet counts and memo velocity derived from the chain-index snapshot taken at as_of.",
       "metrics": {
-        "health_score": 0.6651,
+        "health_score": 0.665,
         "health_grade": "B",
         "total_wallets": 1090,
         "contributors": 349,
@@ -70,11 +70,11 @@
         "memos_yesterday": 275,
         "memo_7d_daily_avg": 130.7,
         "velocity_direction": "rising",
-        "total_transactions": 392668,
-        "total_memos": 28538,
+        "total_transactions": 392841,
+        "total_memos": 28711,
         "sybil_clusters": 6
       },
-      "narrative": "Health: 0.6651 (B). 1090 wallets, 349 contributors. 171 memos today vs 131 avg. Velocity rising.",
+      "narrative": "Health: 0.665 (B). 1090 wallets, 349 contributors. 171 memos today vs 131 avg. Velocity rising.",
       "access": {
         "tier": "free",
         "subscription_required": false,
@@ -85,7 +85,7 @@
       "tier": "premium",
       "name": "Flow of Capital",
       "tagline": "Where PFT moved in the last 24 hours",
-      "as_of": "2026-12-16T13:33:56Z",
+      "as_of": "2026-12-16T14:34:16Z",
       "lookback_window": "24h",
       "methodology_version": "1.1.0",
       "freshness_status": "fresh",
@@ -114,7 +114,7 @@
       "tier": "premium",
       "name": "Who Stirs the Hive",
       "tagline": "Rising contributors, new arrivals, gone-quiet alerts",
-      "as_of": "2026-12-16T13:33:56Z",
+      "as_of": "2026-12-16T14:34:16Z",
       "lookback_window": "168h",
       "methodology_version": "1.1.0",
       "freshness_status": "fresh",
@@ -165,14 +165,14 @@
         ],
         "gone_quiet": [
           {
+            "address": "rsS2Y6CK9dz9dVFjJvRyD2gBdoLPqjaXRZ",
+            "last_active": "2026-11-30T04:45:41.000Z",
+            "lifetime_memos": 803
+          },
+          {
             "address": "raL2kvboRVC7Q1pm7C9VvhJuXK4M1FGwzd",
             "last_active": "2026-09-01T19:06:53.000Z",
             "lifetime_memos": 789
-          },
-          {
-            "address": "rsS2Y6CK9dz9dVFjJvRyD2gBdoLPqjaXRZ",
-            "last_active": "2026-06-23T21:12:31.000Z",
-            "lifetime_memos": 691
           },
           {
             "address": "rDVKRNp3kWE1ykryU8ta6bBZWrFjFetyjB",
@@ -206,7 +206,7 @@
       "tier": "premium",
       "name": "Sybil Watch",
       "tagline": "Anomaly alerts and enforcement state",
-      "as_of": "2026-12-16T13:33:56Z",
+      "as_of": "2026-12-16T14:34:16Z",
       "lookback_window": "24h",
       "methodology_version": "1.1.0",
       "freshness_status": "fresh",
@@ -236,7 +236,7 @@
       "tier": "premium",
       "name": "From the Archive Vault",
       "tagline": "Full-history exclusive insights only we can produce",
-      "as_of": "2026-12-16T13:33:56Z",
+      "as_of": "2026-12-16T14:34:16Z",
       "lookback_window": "24h",
       "methodology_version": "1.1.0",
       "freshness_status": "fresh",
@@ -302,15 +302,15 @@
     "positioning": "The canonical public edition contract for a subscription-native intelligence product: machine-readable, archiveable, tier-aware, downstream-stable, and auditable against live indexed network data."
   },
   "integrity": {
-    "payload_sha256": "sha256:e8dc81cd00a030f8c01e0b9f55fffd24a2479fae768982325ab7e9d1ff3c81fa",
+    "payload_sha256": "sha256:bed63e18f97e6c971f073fe417ac737ba9b219e886e5ea73ffff36f03a941302",
     "generated_from": [
       "chain-index.db",
       "health.json",
       "auth.json"
     ],
     "source_snapshot_hashes": {
-      "health": "sha256:afe7f784eb256c3200fb4dc37e85cfe9184ef9f1a623035238348062e377b296",
-      "auth": "sha256:4327be0f6ce15436478a539213d0459146a775472b7d350c97234690706b0eda"
+      "health": "sha256:0e9fb71a8d2c27494839906a4641d7799643a1ac3707e79c503d875adbf45ba0",
+      "auth": "sha256:3b4ded8e9aa219b62f74d7b08d88a8590269df69d175273f6a958b408ad5b9f1"
     },
     "determinism_note": "Edition generated from indexed public data and published analytics surfaces without manual overrides. Same chain index + same hourly crawl produces the same payload.",
     "canonical_serialization": "json_sort_keys",
