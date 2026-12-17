@@ -4,19 +4,19 @@
   "classifier_version": "1.0.0",
   "scoring_weights_version": "1.0.0",
   "anomaly_rules_version": "1.0.0",
-  "snapshot_id": "2026-12-17T01:00:00Z",
-  "calculated_at": "2026-12-17T01:35:14Z",
-  "next_update_at": "2026-12-17T02:00:00Z",
+  "snapshot_id": "2026-12-17T02:00:00Z",
+  "calculated_at": "2026-12-17T02:35:32Z",
+  "next_update_at": "2026-12-17T03:00:00Z",
   "refresh_cadence": "hourly",
-  "health_score": 0.6589,
+  "health_score": 0.6581,
   "health_score_formula": "sum(component.score * component.weight)",
   "health_grade": "B",
   "component_metrics": {
     "concentration": {
-      "score": 0.8776,
+      "score": 0.8733,
       "weight": 0.2,
-      "contribution": 0.1755,
-      "raw_hhi": 0.105076,
+      "contribution": 0.1747,
+      "raw_hhi": 0.10703,
       "formula": "max(0, min(1, (hhi_bad - HHI) / (hhi_bad - hhi_good)))",
       "description": "Herfindahl-Hirschman Index of memo activity distribution. Lower HHI = more distributed = healthier."
     },
@@ -103,9 +103,9 @@
       "severity": "none",
       "operator": ">",
       "threshold": 0.35,
-      "current_value": 0.1051,
+      "current_value": 0.107,
       "lookback": "current_snapshot",
-      "reason": "HHI=0.1051 below threshold 0.35. Memo activity is reasonably distributed."
+      "reason": "HHI=0.107 below threshold 0.35. Memo activity is reasonably distributed."
     },
     {
       "rule": "BOT_CLUSTER_GROWTH",
@@ -158,15 +158,15 @@
     "clear": 3
   },
   "score_change": {
-    "vs_prior_snapshot": -0.0007,
-    "prior_health_score": 0.6596,
-    "prior_calculated_at": "2026-12-17T00:35:08Z",
+    "vs_prior_snapshot": -0.0008,
+    "prior_health_score": 0.6589,
+    "prior_calculated_at": "2026-12-17T01:35:14Z",
     "largest_movers": [
       {
         "component": "concentration",
-        "delta": -0.0007,
-        "raw_delta": -0.0035,
-        "reason": "HHI moved to 0.1051"
+        "delta": -0.0009,
+        "raw_delta": -0.0043,
+        "reason": "HHI moved to 0.107"
       }
     ]
   },
@@ -175,19 +175,19 @@
     "contributors": 349,
     "bots": 733,
     "infrastructure": 8,
-    "total_transactions": 393971,
-    "memo_transactions": 29839,
+    "total_transactions": 394129,
+    "memo_transactions": 29996,
     "total_edges": 41930,
     "bidirectional_edges": 39732,
     "sybil_clusters": 6,
     "sybil_accounts": 769
   },
   "deltas": {
-    "health_score": -0.0007,
+    "health_score": -0.0008,
     "accounts": 0,
-    "memo_transactions": 125,
+    "memo_transactions": 157,
     "edges": 0,
-    "since": "2026-12-17T00:35:08Z"
+    "since": "2026-12-17T01:35:14Z"
   },
   "data_source": {
     "database": "chain-index.db",
@@ -196,5 +196,5 @@
     "lens_url": "https://pft.permanentupperclass.com/lens/",
     "audit_url": "https://pft.permanentupperclass.com/lens/audit.html"
   },
-  "snapshot_hash": "sha256:3b4d0a944a3e91e69afadb1785036961194ca3482f310da9def2d543b7f081be"
+  "snapshot_hash": "sha256:112a336ba09bb4bd4793371c6bf703b0810fd2627d8a03015aa8a288f3406827"
 }
