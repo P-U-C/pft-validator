@@ -4,9 +4,9 @@
   "classifier_version": "1.0.0",
   "scoring_weights_version": "1.0.0",
   "anomaly_rules_version": "1.0.0",
-  "snapshot_id": "2026-12-17T11:00:00Z",
-  "calculated_at": "2026-12-17T11:35:45Z",
-  "next_update_at": "2026-12-17T12:00:00Z",
+  "snapshot_id": "2026-12-17T12:00:00Z",
+  "calculated_at": "2026-12-17T12:35:50Z",
+  "next_update_at": "2026-12-17T13:00:00Z",
   "refresh_cadence": "hourly",
   "health_score": 0.6552,
   "health_score_formula": "sum(component.score * component.weight)",
@@ -158,17 +158,10 @@
     "clear": 3
   },
   "score_change": {
-    "vs_prior_snapshot": -0.0002,
-    "prior_health_score": 0.6554,
-    "prior_calculated_at": "2026-12-17T10:36:12Z",
-    "largest_movers": [
-      {
-        "component": "concentration",
-        "delta": -0.0002,
-        "raw_delta": -0.0009,
-        "reason": "HHI moved to 0.1134"
-      }
-    ]
+    "vs_prior_snapshot": 0.0,
+    "prior_health_score": 0.6552,
+    "prior_calculated_at": "2026-12-17T11:35:45Z",
+    "largest_movers": []
   },
   "network_summary": {
     "total_accounts": 1090,
@@ -183,11 +176,11 @@
     "sybil_accounts": 769
   },
   "deltas": {
-    "health_score": -0.0002,
+    "health_score": 0.0,
     "accounts": 0,
-    "memo_transactions": 33,
+    "memo_transactions": 0,
     "edges": 0,
-    "since": "2026-12-17T10:36:12Z"
+    "since": "2026-12-17T11:35:45Z"
   },
   "data_source": {
     "database": "chain-index.db",
@@ -196,5 +189,5 @@
     "lens_url": "https://pft.permanentupperclass.com/lens/",
     "audit_url": "https://pft.permanentupperclass.com/lens/audit.html"
   },
-  "snapshot_hash": "sha256:2de09de0a337bb54301dd3ee7fd346717a5ba90dadc150fa6ed7dbefc5b7d0bd"
+  "snapshot_hash": "sha256:deddbe86c842fbe99f3f2727a60d7db548ca8663209932961790b6a8db232ed1"
 }
